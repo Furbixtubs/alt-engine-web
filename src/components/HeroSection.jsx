@@ -76,7 +76,7 @@ export default function HeroSection() {
             and use <img src={heroPhoto} ... />
           */}
             <img
-              src={logo} // Placeholder image; replace with actual hero photo
+              src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*NXW5wemG4J7VyGNKqB0Jcg@2x.jpeg" // Placeholder image; replace with actual hero photo
               alt="Person working on laptop"
               className="hero-card__photo"
             />
