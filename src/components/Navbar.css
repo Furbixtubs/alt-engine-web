@@ -73,10 +73,27 @@
   .navbar__container {
     padding: 0 24px;
   }
+  .navbar__link {
+    font-size: 13px;
+  }
 }
 
 @media (max-width: 520px) {
+  .navbar {
+    height: 52px;
+  }
   .navbar__container {
     padding: 0 16px;
+    gap: 16px;
+  }
+  .navbar__left {
+    gap: 16px;
+  }
+  .navbar__link {
+    font-size: 12px;
+  }
+  .navbar__menu-btn {
+    padding: 8px 20px;
+    font-size: 12px;
   }
 }

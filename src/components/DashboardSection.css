@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
 
 /* ── Section wrapper ── */
 .dashboard-section {
@@ -33,7 +33,7 @@
 /* "Dashboard" label */
 .dashboard-section__label {
   display: block;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 13px;
   font-weight: 700;
   color: #111111;
@@ -43,7 +43,7 @@
 
 /* Title */
 .dashboard-section__title {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 56px;
   font-weight: 800;
   color: #111111;
@@ -54,7 +54,7 @@
 
 /* Body paragraph */
 .dashboard-section__body {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 16px;
   font-weight: 400;
   color: #1a1a1a;
@@ -77,7 +77,7 @@
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 15px;
   font-weight: 400;
   color: #1a1a1a;
@@ -108,7 +108,7 @@
   border: 1.5px solid #c0c0c0;
   border-radius: 4px;
   padding: 12px 28px;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
@@ -124,7 +124,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 14px;
   font-weight: 500;
   color: #111111;
@@ -198,12 +198,56 @@
 
 @media (max-width: 520px) {
   .dashboard-section__container {
-    padding: 64px 24px;
+    padding: 60px 20px;
   }
+
+  .dashboard-section__inner {
+    gap: 32px;
+  }
+
+  .dashboard-section__left {
+    padding-right: 0;
+  }
+
+  .dashboard-section__label {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+
   .dashboard-section__title {
-    font-size: 32px;
+    font-size: 28px;
+    line-height: 1.2;
+    margin: 0 0 20px 0;
   }
+
+  .dashboard-section__body {
+    font-size: 14px;
+    margin: 0 0 24px 0;
+    max-width: 100%;
+  }
+
+  .dashboard-section__bullets {
+    margin: 0 0 32px 0;
+    gap: 14px;
+  }
+
+  .dashboard-section__bullet {
+    font-size: 13px;
+    gap: 10px;
+  }
+
+  .dashboard-section__actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
   .dashboard-section__photo {
-    height: 280px;
+    height: 240px;
+    border-radius: 8px;
+  }
+
+  .dashboard-section__right {
+    padding: 0;
   }
 }

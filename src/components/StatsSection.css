@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap");
 
 /* ── Section wrapper ── */
 .stats-section {
@@ -22,7 +22,7 @@
 
 .stats-section__label {
   display: block;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 13px;
   font-weight: 700;
   color: #111111;
@@ -31,7 +31,7 @@
 }
 
 .stats-section__title {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 58px;
   font-weight: 800;
   color: #111111;
@@ -41,7 +41,7 @@
 }
 
 .stats-section__body {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 16px;
   font-weight: 400;
   color: #1a1a1a;
@@ -74,7 +74,7 @@
 
 /* label row — top of card */
 .stat-card__label {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 14px;
   font-weight: 600;
   color: #111111;
@@ -84,7 +84,7 @@
 
 /* big number */
 .stat-card__value {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 80px;
   font-weight: 800;
   color: #111111;
@@ -103,7 +103,7 @@
 
 /* description below rule */
 .stat-card__desc {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 14px;
   font-weight: 400;
   color: #1a1a1a;
@@ -127,7 +127,7 @@
   border: 1.5px solid #c0c0c0;
   border-radius: 4px;
   padding: 12px 28px;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
@@ -143,7 +143,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 14px;
   font-weight: 500;
   color: #111111;
@@ -179,9 +179,65 @@
 
 @media (max-width: 520px) {
   .stats-section__container {
-    padding: 64px 24px 80px;
+    padding: 60px 20px 80px;
   }
+
+  .stats-section__header {
+    margin-bottom: 48px;
+  }
+
+  .stats-section__label {
+    font-size: 12px;
+    margin-bottom: 12px;
+  }
+
   .stats-section__title {
-    font-size: 34px;
+    font-size: 28px;
+    line-height: 1.2;
+    margin: 0 0 18px 0;
+  }
+
+  .stats-section__body {
+    font-size: 14px;
+    max-width: 100%;
+  }
+
+  .stats-section__grid {
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+
+  .stat-card {
+    padding: 20px 24px 24px;
+  }
+
+  .stat-card__label {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+
+  .stat-card__value {
+    font-size: 56px;
+    margin-bottom: 16px;
+  }
+
+  .stat-card__divider {
+    margin: 0 0 14px 0;
+  }
+
+  .stat-card__desc {
+    font-size: 12px;
+  }
+
+  .stats-section__actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .stats-section__btn-outline {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
   }
 }

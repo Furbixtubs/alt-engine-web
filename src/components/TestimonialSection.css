@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
 
 /* ── Section wrapper ── */
 .testimonial-section {
@@ -66,7 +66,9 @@
   /* nudge triangle visually center */
   padding-left: 6px;
   cursor: pointer;
-  transition: background 0.2s, transform 0.2s;
+  transition:
+    background 0.2s,
+    transform 0.2s;
 }
 
 .testimonial-section__play:hover {
@@ -94,7 +96,7 @@
 
 /* Quote */
 .testimonial-section__quote {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 22px;
   font-weight: 400;
   font-style: normal;
@@ -118,7 +120,7 @@
 }
 
 .testimonial-section__author-name {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 14px;
   font-weight: 600;
   color: #111111;
@@ -126,7 +128,7 @@
 }
 
 .testimonial-section__author-role {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 13px;
   font-weight: 400;
   color: #666666;
@@ -149,7 +151,7 @@
 }
 
 .webflow-logo__text {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 18px;
   font-weight: 700;
   color: #111111;
@@ -184,13 +186,55 @@
 
 @media (max-width: 520px) {
   .testimonial-section {
-    padding: 64px 20px;
+    background: #d4d4d4;
+    padding: 60px 20px;
   }
+
+  .testimonial-section__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .testimonial-section__video {
+    aspect-ratio: 16 / 9;
+    max-width: 100%;
+  }
+
+  .testimonial-section__play {
+    width: 72px;
+    height: 72px;
+    border-radius: 12px;
+  }
+
+  .testimonial-section__stars {
+    margin-bottom: 24px;
+  }
+
   .testimonial-section__quote {
-    font-size: 17px;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0 0 32px 0;
   }
+
   .testimonial-section__author-row {
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .testimonial-section__author-name {
+    font-size: 13px;
+  }
+
+  .testimonial-section__author-role {
+    font-size: 12px;
+  }
+
+  .testimonial-section__divider {
+    display: none;
+  }
+
+  .webflow-logo__text {
+    font-size: 14px;
   }
 }

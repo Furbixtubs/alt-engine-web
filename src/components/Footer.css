@@ -275,3 +275,84 @@
     gap: 12px;
   }
 }
+
+@media (max-width: 520px) {
+  .footer__newsletter {
+    padding: 48px 20px 40px;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .footer__newsletter-left {
+    width: 100%;
+  }
+
+  .footer__newsletter-title {
+    font-size: 16px;
+  }
+
+  .footer__newsletter-sub {
+    font-size: 13px;
+  }
+
+  .footer__newsletter-right {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .footer__newsletter-form {
+    width: 100%;
+  }
+
+  .footer__email-input {
+    width: 100%;
+    padding: 11px 16px;
+    font-size: 13px;
+  }
+
+  .footer__subscribe-btn {
+    width: 100%;
+    padding: 11px 24px;
+    font-size: 13px;
+    border-radius: 0 0 4px 4px;
+  }
+
+  .footer__privacy {
+    font-size: 11px;
+    margin-top: 8px;
+  }
+
+  .footer__links-grid {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+    gap: 28px 0;
+  }
+
+  .footer__col-heading {
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+
+  .footer__col-list {
+    gap: 12px;
+  }
+
+  .footer__link {
+    font-size: 13px;
+  }
+
+  .footer__bottom {
+    padding: 24px 20px 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .footer__logo {
+    font-size: 28px;
+  }
+
+  .footer__copyright {
+    font-size: 12px;
+  }
+}
