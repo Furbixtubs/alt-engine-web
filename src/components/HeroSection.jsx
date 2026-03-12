@@ -1,4 +1,5 @@
 import "./HeroSection.css";
+import logo from "../images/hero-image.png"; // Placeholder image path; replace with actual image in src/assets/
 
 export default function HeroSection() {
   return (
@@ -75,7 +76,7 @@ export default function HeroSection() {
             and use <img src={heroPhoto} ... />
           */}
             <img
-              src="src\images\hero-image.png"
+              src={logo} // Placeholder image; replace with actual hero photo
               alt="Person working on laptop"
               className="hero-card__photo"
             />
